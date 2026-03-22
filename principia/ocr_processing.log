@@ -1,0 +1,79 @@
+2026-03-22 14:26:06,788 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-03-22 14:26:06,788 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-22 14:29:57,642 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-03-22 14:29:57,651 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 14:29:57] "[35m[1mPOST /api/convert HTTP/1.1[0m" 500 -
+2026-03-22 14:38:40,377 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-22 14:38:40,384 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 14:38:40] "[35m[1mPOST /api/convert HTTP/1.1[0m" 500 -
+2026-03-22 14:38:45,580 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 404 Not Found"
+2026-03-22 14:38:45,583 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 14:38:45] "[35m[1mPOST /api/convert HTTP/1.1[0m" 500 -
+2026-03-22 14:43:11,896 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 14:43:11,906 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 14:43:11] "POST /api/convert HTTP/1.1" 200 -
+2026-03-22 14:43:37,753 - ocr_system - INFO - ø™ º OCR ¥¶¿Ì»ŒŒÒ: a8ebe36a-6781-49b9-af69-4e5ca12db903
+2026-03-22 14:43:37,774 - ocr_system - INFO -  π”√ƒ£–Õ: doubao-seed-2-0-pro-260215 Ω¯–– OCR ¥¶¿Ì
+2026-03-22 14:43:37,776 - ocr_system - INFO - »ŒŒÒ a8ebe36a-6781-49b9-af69-4e5ca12db903: ≈‰÷√ÕÍ≥…£¨◊º±∏¥¶¿ÌÕº∆¨
+2026-03-22 14:43:37,776 - ocr_system - INFO - »ŒŒÒ a8ebe36a-6781-49b9-af69-4e5ca12db903: ø™ º‘§¥¶¿ÌÕº∆¨
+2026-03-22 14:43:37,776 - ocr_system - INFO - »ŒŒÒ a8ebe36a-6781-49b9-af69-4e5ca12db903: Õº∆¨‘§¥¶¿ÌÕÍ≥…
+2026-03-22 14:43:37,776 - ocr_system - INFO - »ŒŒÒ a8ebe36a-6781-49b9-af69-4e5ca12db903:  ∂±Ã· æππΩ®ÕÍ≥…
+2026-03-22 14:43:37,776 - ocr_system - INFO - »ŒŒÒ a8ebe36a-6781-49b9-af69-4e5ca12db903: «Î«Û OCR ∑˛ŒÒ
+2026-03-22 14:43:52,192 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 14:43:52,194 - ocr_system - INFO - »ŒŒÒ a8ebe36a-6781-49b9-af69-4e5ca12db903: OCR ∑˛ŒÒœÏ”¶ ’µΩ
+2026-03-22 14:43:52,194 - ocr_system - INFO - »ŒŒÒ a8ebe36a-6781-49b9-af69-4e5ca12db903: ’˝‘⁄∫Û¥¶¿Ì OCR Ω·π˚
+2026-03-22 14:43:52,196 - ocr_system - INFO - »ŒŒÒ a8ebe36a-6781-49b9-af69-4e5ca12db903: OCR ¥¶¿ÌÕÍ≥…£¨∫ƒ ±: 14.44 √Î
+2026-03-22 14:43:52,196 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 14:43:52] "POST /api/ocr HTTP/1.1" 200 -
+2026-03-22 14:44:00,804 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 14:45:05,409 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 14:45:05,412 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 14:45:05] "POST /api/analyze HTTP/1.1" 200 -
+2026-03-22 14:45:52,004 - ocr_system - INFO - ø™ º OCR ¥¶¿Ì»ŒŒÒ: 82bdc412-007b-4a4e-b2f9-230cb6e2e265
+2026-03-22 14:45:52,020 - ocr_system - INFO -  π”√ƒ£–Õ: doubao-seed-2-0-pro-260215 Ω¯–– OCR ¥¶¿Ì
+2026-03-22 14:45:52,020 - ocr_system - INFO - »ŒŒÒ 82bdc412-007b-4a4e-b2f9-230cb6e2e265: ≈‰÷√ÕÍ≥…£¨◊º±∏¥¶¿ÌÕº∆¨
+2026-03-22 14:45:52,020 - ocr_system - INFO - »ŒŒÒ 82bdc412-007b-4a4e-b2f9-230cb6e2e265: ø™ º‘§¥¶¿ÌÕº∆¨
+2026-03-22 14:45:52,022 - ocr_system - INFO - »ŒŒÒ 82bdc412-007b-4a4e-b2f9-230cb6e2e265: Õº∆¨‘§¥¶¿ÌÕÍ≥…
+2026-03-22 14:45:52,024 - ocr_system - INFO - »ŒŒÒ 82bdc412-007b-4a4e-b2f9-230cb6e2e265:  ∂±Ã· æππΩ®ÕÍ≥…
+2026-03-22 14:45:52,024 - ocr_system - INFO - »ŒŒÒ 82bdc412-007b-4a4e-b2f9-230cb6e2e265: «Î«Û OCR ∑˛ŒÒ
+2026-03-22 14:45:58,188 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 14:45:58,189 - ocr_system - INFO - »ŒŒÒ 82bdc412-007b-4a4e-b2f9-230cb6e2e265: OCR ∑˛ŒÒœÏ”¶ ’µΩ
+2026-03-22 14:45:58,191 - ocr_system - INFO - »ŒŒÒ 82bdc412-007b-4a4e-b2f9-230cb6e2e265: ’˝‘⁄∫Û¥¶¿Ì OCR Ω·π˚
+2026-03-22 14:45:58,192 - ocr_system - INFO - »ŒŒÒ 82bdc412-007b-4a4e-b2f9-230cb6e2e265: OCR ¥¶¿ÌÕÍ≥…£¨∫ƒ ±: 6.19 √Î
+2026-03-22 14:45:58,195 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 14:45:58] "POST /api/ocr HTTP/1.1" 200 -
+2026-03-22 14:46:50,581 - ocr_system - INFO - ø™ º OCR ¥¶¿Ì»ŒŒÒ: bf32fb64-2e3a-49ac-9105-3803b4c7b34e
+2026-03-22 14:46:50,598 - ocr_system - INFO -  π”√ƒ£–Õ: doubao-seed-2-0-pro-260215 Ω¯–– OCR ¥¶¿Ì
+2026-03-22 14:46:50,598 - ocr_system - INFO - »ŒŒÒ bf32fb64-2e3a-49ac-9105-3803b4c7b34e: ≈‰÷√ÕÍ≥…£¨◊º±∏¥¶¿ÌÕº∆¨
+2026-03-22 14:46:50,598 - ocr_system - INFO - »ŒŒÒ bf32fb64-2e3a-49ac-9105-3803b4c7b34e: ø™ º‘§¥¶¿ÌÕº∆¨
+2026-03-22 14:46:50,598 - ocr_system - INFO - »ŒŒÒ bf32fb64-2e3a-49ac-9105-3803b4c7b34e: Õº∆¨‘§¥¶¿ÌÕÍ≥…
+2026-03-22 14:46:50,598 - ocr_system - INFO - »ŒŒÒ bf32fb64-2e3a-49ac-9105-3803b4c7b34e:  ∂±Ã· æππΩ®ÕÍ≥…
+2026-03-22 14:46:50,598 - ocr_system - INFO - »ŒŒÒ bf32fb64-2e3a-49ac-9105-3803b4c7b34e: «Î«Û OCR ∑˛ŒÒ
+2026-03-22 14:47:08,870 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 14:47:08,872 - ocr_system - INFO - »ŒŒÒ bf32fb64-2e3a-49ac-9105-3803b4c7b34e: OCR ∑˛ŒÒœÏ”¶ ’µΩ
+2026-03-22 14:47:08,872 - ocr_system - INFO - »ŒŒÒ bf32fb64-2e3a-49ac-9105-3803b4c7b34e: ’˝‘⁄∫Û¥¶¿Ì OCR Ω·π˚
+2026-03-22 14:47:08,872 - ocr_system - INFO - »ŒŒÒ bf32fb64-2e3a-49ac-9105-3803b4c7b34e: OCR ¥¶¿ÌÕÍ≥…£¨∫ƒ ±: 18.29 √Î
+2026-03-22 14:47:08,873 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 14:47:08] "POST /api/ocr HTTP/1.1" 200 -
+2026-03-22 14:47:09,394 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 14:47:09] "GET /api/ocr/progress/bf32fb64-2e3a-49ac-9105-3803b4c7b34e HTTP/1.1" 200 -
+2026-03-22 14:51:47,663 - ocr_system - INFO - ø™ º OCR ¥¶¿Ì»ŒŒÒ: aa090da5-907f-4cd6-83d0-d314566279b4
+2026-03-22 14:51:47,678 - ocr_system - INFO -  π”√ƒ£–Õ: doubao-seed-2-0-pro-260215 Ω¯–– OCR ¥¶¿Ì
+2026-03-22 14:51:47,679 - ocr_system - INFO - »ŒŒÒ aa090da5-907f-4cd6-83d0-d314566279b4: ≈‰÷√ÕÍ≥…£¨◊º±∏¥¶¿ÌÕº∆¨
+2026-03-22 14:51:47,679 - ocr_system - INFO - »ŒŒÒ aa090da5-907f-4cd6-83d0-d314566279b4: ø™ º‘§¥¶¿ÌÕº∆¨
+2026-03-22 14:51:47,680 - ocr_system - INFO - »ŒŒÒ aa090da5-907f-4cd6-83d0-d314566279b4: Õº∆¨‘§¥¶¿ÌÕÍ≥…
+2026-03-22 14:51:47,680 - ocr_system - INFO - »ŒŒÒ aa090da5-907f-4cd6-83d0-d314566279b4:  ∂±Ã· æππΩ®ÕÍ≥…
+2026-03-22 14:51:47,680 - ocr_system - INFO - »ŒŒÒ aa090da5-907f-4cd6-83d0-d314566279b4: «Î«Û OCR ∑˛ŒÒ
+2026-03-22 14:52:06,059 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 14:52:06,059 - ocr_system - INFO - »ŒŒÒ aa090da5-907f-4cd6-83d0-d314566279b4: OCR ∑˛ŒÒœÏ”¶ ’µΩ
+2026-03-22 14:52:06,060 - ocr_system - INFO - »ŒŒÒ aa090da5-907f-4cd6-83d0-d314566279b4: ’˝‘⁄∫Û¥¶¿Ì OCR Ω·π˚
+2026-03-22 14:52:06,061 - ocr_system - INFO - »ŒŒÒ aa090da5-907f-4cd6-83d0-d314566279b4: OCR ¥¶¿ÌÕÍ≥…£¨∫ƒ ±: 18.40 √Î
+2026-03-22 14:52:06,061 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 14:52:06] "POST /api/ocr HTTP/1.1" 200 -
+2026-03-22 14:52:07,222 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 14:52:07] "GET /api/ocr/progress/aa090da5-907f-4cd6-83d0-d314566279b4 HTTP/1.1" 200 -
+2026-03-22 15:03:03,220 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 15:03:03,363 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 15:03:10,138 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 15:04:03,745 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 15:04:03,746 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 15:04:03] "POST /api/analyze HTTP/1.1" 200 -
+2026-03-22 15:04:17,710 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 15:04:17,711 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 15:04:17] "POST /api/analyze HTTP/1.1" 200 -
+2026-03-22 15:04:21,398 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 15:04:21,400 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 15:04:21] "POST /api/analyze HTTP/1.1" 200 -
+2026-03-22 15:12:46,479 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 15:12:52,073 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 15:13:36,997 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 15:13:36,998 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 15:13:36] "POST /api/analyze HTTP/1.1" 200 -
+2026-03-22 15:14:15,327 - httpx - INFO - HTTP Request: POST https://ark.cn-beijing.volces.com/api/v3/chat/completions "HTTP/1.1 200 OK"
+2026-03-22 15:14:15,328 - werkzeug - INFO - 127.0.0.1 - - [22/Mar/2026 15:14:15] "POST /api/analyze HTTP/1.1" 200 -
